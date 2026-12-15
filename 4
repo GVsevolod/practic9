@@ -1,0 +1,35 @@
+n = int(input())
+
+last = n % 10 # Последняя цифра
+
+count3 = 0 # счёт 3
+count_last = 0 # сколько раз встречается последняя цифра
+count_even = 0 # сколько чётных цифр
+sum5 = 0 # сумма цифр больше пяти
+mult7 = 1 # произведение цифр, больше семи
+count05 = 0 # сколько раз встречаются 0 и 5 вместе
+
+num = n
+while num > 0:
+    digit = num % 10
+    num = num // 10
+
+    if digit == 3:
+        count3 += 1
+    if digit == last:
+        count_last += 1
+    if digit % 2 == 0:
+        count_even += 1
+    if digit > 5:
+        sum5 += digit
+    if digit > 7:
+        mult7 *= digit
+    if digit == 0 or digit == 5:
+        count05 += 1
+
+print(count3)
+print(count_last)
+print(count_even)
+print(sum5)
+print(mult7)
+print(count05)
